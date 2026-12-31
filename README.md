@@ -25,7 +25,7 @@
 
 ## Overview
 
-Spatial intelligence is essential for vision–language models (VLMs) in 3D scene understanding and embodied interaction, yet scalable training data with exact 3D ground truth and diverse geometry remains scarce. We introduce **Game as Environment**, turning the 3D open-world game Minecraft into a lightweight, **CPU-only** spatial data engine that converts independent procedural indoor–outdoor worlds into balanced, verified single-view, multi-view, and dynamic spatial VQA without costly real-world capture, manual labeling, or heavy GPU rendering.
+Spatial reasoning is essential for vision–language models (VLMs) in 3D scene understanding and embodied interaction, yet scalable training data with exact 3D ground truth and diverse geometry remains scarce. We introduce **Game as Environment**, turning the 3D open-world game Minecraft into a lightweight, **CPU-only** spatial data engine that converts independent procedural indoor–outdoor worlds into balanced, verified single-view, multi-view, and dynamic spatial VQA without costly real-world capture, manual labeling, or heavy GPU rendering.
 
 ### Key Highlights
 
